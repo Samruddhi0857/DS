@@ -1,0 +1,11 @@
+module corbacalc
+{
+    interface calculator
+    {
+        double calculatorfunc(
+            in double x,
+            in double y,
+            in long option
+        );
+    };
+};
